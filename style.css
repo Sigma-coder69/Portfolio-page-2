@@ -9,7 +9,7 @@ nav {
     justify-content: space-around;
     align-items: center;
     padding: 20px;
-    background: rgb(250, 248, 248);
+    background: rgb(233, 232, 232);
     position: sticky;
 }
 
@@ -127,4 +127,10 @@ nav a:hover, nav a.active {
     transform: translateY(-2px);
     box-shadow: 0 0 20px rgb(70, 23, 133);
     transition-duration: 1s;
+}
+
+.img-card{
+width: 60px;
+height: 60px;
+    object-fit: cover;
 }
